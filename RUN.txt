@@ -1,0 +1,14 @@
+Event card ticket: how to run
+
+Serve this folder with any static server (the map data loads with fetch, so opening index.html straight from disk will not show the map), for example:
+  python3 -m http.server 8000
+then open http://localhost:8000/
+
+Interactions to film:
+1. Hover the ticket: it tilts with a light glare (mouse).
+2. Tap the hosts pill: "Who will welcome you at sphères" opens, with the guest row at the bottom.
+3. Directions: the route sheet opens with the map (tram or car).
+4. Show pass: the ticket flips to the QR pass; "Back to ticket" flips it back. On touch, a sideways swipe does the same.
+
+Side panel: Night / Paper style and Reset.
+Event image and host photos belong to Visual Fields. Map © OpenFreeMap, OpenMapTiles, OpenStreetMap contributors.
